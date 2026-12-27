@@ -1,0 +1,6 @@
+{
+  "name": "Tomato Live",
+  "description": "High-concurrency food delivery order dispatch and live rider tracking backend with real-time SSE, atomic assignment, HMAC payment webhooks, OpenAPI docs, and Gemini-powered order support.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
